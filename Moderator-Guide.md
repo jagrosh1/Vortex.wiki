@@ -10,7 +10,7 @@ All of these commands are very straightforward. The syntax for each is `>>comman
 
 Examples:
 
-`>>kick @Looney#0001 @BeastInThaEast#0001 @Socrates#0001 raiding
->>mute @b1nzy#0851 @Shuu#0001 10 min Trolling
->>softban 103559217914318848
->>ban 120396406836953089 @Flam#0001`
+`>>kick @Looney#0001 @BeastInThaEast#0001 @Socrates#0001 raiding`
+`>>mute @b1nzy#0851 @Shuu#0001 10 min Trolling`
+`>>softban 103559217914318848`
+`>>ban 120396406836953089 @Flam#0001`
