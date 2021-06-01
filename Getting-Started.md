@@ -13,6 +13,6 @@ To operate correctly, Vortex needs the permissions to be able to complete necess
 # 🌀 Settings
 The next step is configuring vortex for your server! You can type `>>help settings` to see a full list of settings commands, `>>help automod` to see a full list of automod commands, or check out the Full Command Reference
 
-**Muted Role**
+## **Muted Role**
 
 The Muted role is a role that (usually) can be applied to a user to prevent them from sending messages, adding reactions, speaking, and connecting to voice channels. To create a Muted role with this default functionality, run >>setup muted. You can also customize the permissions after creation to your liking (such as also causing it to remove Read Messages perms in some channels, or allowing sending messages in a "time-out" channel).
