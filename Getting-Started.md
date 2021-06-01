@@ -1,8 +1,7 @@
 # 🌀 Adding Vortex to Your Server
 
 The first step is to make sure that Vortex is actually on your server! To add a bot to your server, you must have the **Manage Server** permission on the server. If you do, you can click this link to add Vortex to your server:
-
-[Vortex Bot Invite](https://discord.com/oauth2/authorize?client_id=843564155977990145&scope=bot%20applications.commands&permissions=2147483647)
+  [Vortex Bot Invite](https://discord.com/oauth2/authorize?client_id=843564155977990145&scope=bot%20applications.commands&permissions=2147483647)
 
 If your server isn't listed, make sure you are correctly logged in by visiting [https://discordapp.com/login](https://discordapp.com/login)
 
