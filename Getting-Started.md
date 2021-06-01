@@ -15,4 +15,16 @@ The next step is configuring vortex for your server! You can type `>>help settin
 
 ## **Muted Role**
 
-The Muted role is a role that (usually) can be applied to a user to prevent them from sending messages, adding reactions, speaking, and connecting to voice channels. To create a Muted role with this default functionality, run >>setup muted. You can also customize the permissions after creation to your liking (such as also causing it to remove Read Messages perms in some channels, or allowing sending messages in a "time-out" channel).
+The Muted role is a role that (usually) can be applied to a user to prevent them from sending messages, adding reactions, speaking, and connecting to voice channels. To create a Muted role with this default functionality, run `>>setup muted`. You can also customize the permissions after creation to your liking (such as also causing it to remove Read Messages perms in some channels, or allowing sending messages in a "time-out" channel).
+
+## **Logs**
+
+Vortex has various logs to keep track of different kinds of server activity. All commands for logs are found in the Settings commands, available via `>>help settings` or on the Full Command Reference. If your server is utilizing the strike system, it is recommended to enable (at minimum) the ModLog.
+
+## **Moderator Role**
+
+The Moderator Role is a role that allows a user with said role to use all Moderation commands. The full list of Moderation commands is available via >>help mod as well as on the Full Command Reference. To set a role to be the Moderator role, use `>>modrole <rolename>` (for example, if your moderator role is called "Staff", you'd run `>>modrole Staff`). To disable the Moderator role, run `>>modrole none`.
+
+## **AutoMod**
+
+For full information about the AutoMod and its features, check out the Auto-Moderation page. You can set the default automod settings using `>>setup automod.`
