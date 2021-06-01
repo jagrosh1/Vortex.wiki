@@ -20,5 +20,5 @@ Vortex is a bot designed to keep your server safe and your staff team organized.
    * Prevent name hoisting
 * Customization (bot prefix, log timezone, moderator role)
 
-** ℹ History and Motivation
+## ℹ History and Motivation
 Vortex started as a bot to stop mass-mention spammers in their tracks and delete advertisements. At the time, it was becoming almost a daily occurrence that someone using a selfbot or other spam tool would join a server and start mentioning as many different people at once. Additionally, it was meant to be able to perform moderation actions en-masse, like banning a long list of people. Over time it also gained some other simple features like detecting and removing spammed messages, preventing raids, and some basic logging.
