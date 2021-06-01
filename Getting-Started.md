@@ -23,7 +23,7 @@ Vortex has various logs to keep track of different kinds of server activity. All
 
 ## **Moderator Role**
 
-The Moderator Role is a role that allows a user with said role to use all Moderation commands. The full list of Moderation commands is available via >>help mod as well as on the Full Command Reference. To set a role to be the Moderator role, use `>>modrole <rolename>` (for example, if your moderator role is called "Staff", you'd run `>>modrole Staff`). To disable the Moderator role, run `>>modrole none`.
+The Moderator Role is a role that allows a user with said role to use all Moderation commands. The full list of Moderation commands is available via `>>help mod` as well as on the Full Command Reference. To set a role to be the Moderator role, use `>>modrole <rolename>` (for example, if your moderator role is called "Staff", you'd run `>>modrole Staff`). To disable the Moderator role, run `>>modrole none`.
 
 ## **AutoMod**
 
